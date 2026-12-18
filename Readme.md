@@ -1,10 +1,10 @@
 # Exploring Trends in Child Malnutrition, Adult Obesity and Undernourishment in Nigeria (2020–2024)
 
 ## Project Overview
-This project examines selected nutrition indicators in Nigeria using publicly available datasets. It explores trends in child stunting, wasting, overweight, adult obesity and population-level undernourishment.
+This project examined selected nutrition indicators in Nigeria using publicly available datasets. It explored trends in child stunting, wasting, overweight, adult obesity and population-level undernourishment.
 
 ## Project Objectives
-- Examine adult obesity prevalence between 2020 and 2024.
+- Examined adult obesity prevalence between 2020 and 2024.
 - Analyse available child malnutrition estimates.
 - Examine changes in population-level undernourishment.
 - Visualise the findings using appropriate charts.
@@ -48,6 +48,7 @@ Complete annual observations were not available for child wasting and child over
 - `Nigeria_Nutrition_Data_Analysis.ipynb` – Main analysis notebook.
 - `raw data/` – Original and cleaned datasets.
 - `visualizations/` – Saved charts.
+- `Nigeria_Nutrition_Dashboard_2020-2022`- Power BI Dashboard 
 
 ## Project Information
 **Project:** CodeAlpha Data Analytics Internship  
