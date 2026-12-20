@@ -17,13 +17,11 @@ The visualizations were developed to communicate important patterns in the datas
 
 ## 3. Tools and Technologies Used
 
-| Tool | Purpose |
-| Python | Programming language used for visualization. |
-| Jupyter Notebook | Environment used to write and execute visualization code. |
-| Matplotlib | Used to create charts and display nutrition trends. |
-| Pandas | Used to organize and prepare datasets for visualization. |
-| Microsoft Power BI | Used to build the interactive nutrition dashboard. |
-| GitHub | Used to host and share project files and documentation. |
+ Python; Programming language used for visualization. 
+ Jupyter Notebook; Environment used to write and execute visualization code. 
+ Matplotlib; Used to create charts and display nutrition trends. 
+ Pandas; Used to organize and prepare datasets for visualization. 
+ Microsoft Power BI; Used to build the interactive nutrition dashboard. 
 
 ## 4. Visualizations Created
 
