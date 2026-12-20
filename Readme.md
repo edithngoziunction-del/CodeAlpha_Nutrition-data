@@ -1,4 +1,4 @@
-# CodeAlpha Task 3: Data Visualization
+# CodeAlpha Task 2: Data Visualization
 
 ## Project Title
 **Exploring Trends in Child Malnutrition, Adult Obesity and Undernourishment in Nigeria (2020–2024)**
